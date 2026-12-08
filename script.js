@@ -615,26 +615,6 @@ class TerminalPortfolio {
                     </div>
                 </div>`;
         await this.typeText(aboutContent, 'about-content', 5);
-        this.addOutput(`
-            <section class="creator-card" aria-label="Content creator">
-                <div class="creator-heading">
-                    <img class="creator-profile" src="Profile.png" alt="Ms. Waraynon ng Japan creator profile" width="1122" height="1402" loading="lazy">
-                    <div>
-                        <p class="creator-eyebrow">A LITTLE MORE ABOUT ME / CONTENT CREATOR</p>
-                        <h2>Ms. Waraynon ng Japan</h2>
-                    </div>
-                </div>
-                <p>Beyond design and code, I share daily-life vlogs, everyday moments, and stories from life in Japan. Come along and get to know the person behind the projects.</p>
-                <div class="creator-socials">
-                    <a href="https://www.youtube.com/@Ms.WaraynonngJapan" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i><span>YouTube</span><span class="social-arrow" aria-hidden="true">↗</span></a>
-                    <a href="https://www.instagram.com/yenajavier?obrf=cDNpZm9rNzV2dWxq&utm_source=qr" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i><span>Instagram</span><span class="social-arrow" aria-hidden="true">↗</span></a>
-                    <a href="https://www.tiktok.com/@ms.waraynon02" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok" aria-hidden="true"></i><span>TikTok</span><span class="social-arrow" aria-hidden="true">↗</span></a>
-                    <a href="https://www.facebook.com/share/1DdN4pm8w5/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i><span>Facebook</span><span class="social-arrow" aria-hidden="true">↗</span></a>
-                </div>
-                <p class="creator-support"><strong>Get to know me &amp; support my journey.</strong></p>
-                <p>Watch a vlog, say hello, and follow along. Your support means so much!</p>
-            </section>`, 'creator-content');
-
     }
 
     async showSkills() {
